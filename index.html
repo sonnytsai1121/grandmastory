@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>員山數位記憶庫 - 互動地圖與文史地景</title>
+    <!-- 引入 Leaflet 地圖 CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 頁首標題區 -->
+    <header class="site-header">
+        <h1>員山DOC 地方文史與地景記憶庫</h1>
+        <p>點擊地圖上的地標，探索在地長者的生活記憶與文史故事</p>
+    </header>
+
+    <!-- 主內容區：地圖與側邊資訊欄 -->
+    <main class="main-container">
+        <!-- 互動地圖容器 -->
+        <div id="map"></div>
+
+        <!-- 側邊地景詳情資訊面板 -->
+        <aside id="info-panel" class="info-panel">
+            <button id="close-btn" class="close-btn">&times;</button>
+            <div id="panel-content">
+                <div class="placeholder-text">
+                    <h3>歡迎探索員山地景</h3>
+                    <p>請點擊地圖上的紅點標籤，查看詳細文史資訊與長者的私房記憶。</p>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <!-- 引入 Leaflet 地圖 JS 與 自訂邏輯 -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
